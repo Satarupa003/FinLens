@@ -23,7 +23,6 @@ It runs **completely free and fully offline**. No cloud account, subscription, o
 - [Troubleshooting](#troubleshooting)
 - [Limitations](#limitations)
 - [Roadmap](#roadmap)
-- [Credits](#credits)
 
 ---
 
@@ -305,7 +304,3 @@ Everything is stored locally under `data/`:
 | `data/investor_intelligence.db` | SQLite database of extracted KPIs |
 
 ---
-
-## Credits
-
-Finlens is based on [Sandesh-hase/AI-Powered-Investor-Intelligence-Platform](https://github.com/Sandesh-hase/AI-Powered-Investor-Intelligence-Platform), which uses Azure OpenAI, Azure AI Search, and Azure PostgreSQL. This version replaces those paid services with free, local, open-source alternatives.
